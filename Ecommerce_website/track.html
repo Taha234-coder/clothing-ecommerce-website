@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Track Your Order</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      padding: 20px;
+    }
+    .track-container {
+      max-width: 500px;
+      margin: auto;
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    input[type="text"] {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #000;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .status-box {
+      margin-top: 20px;
+      padding: 15px;
+      border: 1px solid #000;
+      border-radius: 5px;
+      background-color: #f9f9f9;
+    }
+    .error {
+      color: red;
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    /* Spinner Styles */
+    .spinner {
+      display: none;
+      margin: 20px auto;
+      width: 40px;
+      height: 40px;
+      border: 4px solid #ccc;
+      border-top: 4px solid #000;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="track-container">
+  <h2>Track Your Order</h2>
+  <input type="text" id="orderIdInput" placeholder="Enter your Order ID">
+  <button onclick="trackOrder()">Track Order</button>
+
+  <div class="spinner" id="spinner"></div>
+
+  <div id="statusBox" class="status-box" style="display: none;"></div>
+  <div id="errorMsg" class="error"></div>
+</div>
+
+<script>
+  const orders = {
+    "ORD123": {
+      status: "Shipped",
+      expected: "July 9, 2025"
+    },
+    "ORD456": {
+      status: "Out for Delivery",
+      expected: "July 7, 2025"
+    },
+    "ORD789": {
+      status: "Delivered",
+      expected: "July 5, 2025"
+    }
+  };
+
+  function trackOrder() {
+    const input = document.getElementById("orderIdInput").value.trim().toUpperCase();
+    const statusBox = document.getElementById("statusBox");
+    const errorMsg = document.getElementById("errorMsg");
+    const spinner = document.getElementById("spinner");
+
+    // Reset previous messages
+    statusBox.style.display = "none";
+    errorMsg.innerText = "";
+    spinner.style.display = "block";
+
+    // Simulate loading (e.g., fetching from server)
+    setTimeout(() => {
+      spinner.style.display = "none";
+
+      if (orders[input]) {
+        const order = orders[input];
+        statusBox.style.display = "block";
+        statusBox.innerHTML = `
+          <strong>Order ID:</strong> ${input}<br>
+          <strong>Status:</strong> ${order.status}<br>
+          <strong>Expected Delivery:</strong> ${order.expected}
+        `;
+      } else {
+        errorMsg.innerText = "Invalid Order ID. Please try again.";
+      }
+    }, 1500); // Delay 1.5 seconds for spinner effect
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- AOS CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+
+  <!-- AOS JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <link rel="stylesheet" href="zaz.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <title>Thread-Clothing Brand</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+
+</head>
+
+<body>
+  <!DOCTYPE html>
+  <html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Top Offer Banner</title>
+
+  </head>
+
+  <body>
+
+    <div class="top-banner">
+      <div class="slide-container">
+        🎉 Free Delivery on Orders Above ₹499 &nbsp;&nbsp;&nbsp; 🔥 50% Off on First Purchase &nbsp;&nbsp;&nbsp; 🕒
+        Limited Time Offer - Shop Now!
+      </div>
+    </div>
+    <div class="opt">
+      <div class="logo"> <span style="font-weight: bold; font-size: larger;">THREAD VERSE</span></div>
+      <div class="vari">
+        <li><a href="zaz.html">Home</a></li>
+        <li><a href="newarri.html">New Arrivals</a></li>
+        <li><a href="trouser.html">Trousers</a></li>
+        <li><a href="over.html">Over sized t-shirts</a></li>
+        <li><a href="hoodie.html">Hoodies</a></li>
+        <li><a href="contact-us.html">Contact us </a></li>
+        <li><a href="track.html">Trac Your Order</a></li>
+      </div>
+      <div class="icons">
+        <li><i class="fa-solid fa-magnifying-glass icoo" ></i></li>
+
+        <li><i class="fa-solid fa-user chico"></i>
+          <ul class="profile-dropdown" id="profileDropdown">
+            <li><a href="#">My Profile</a></li>
+            <li><a href="#">My Orders</a></li>
+            <li><a href="#">Logout</a></li>
+          </ul>
+        <li><i class="fa-solid fa-bag-shopping icoos"></i>
+
+        </li>
+        <button id="darkModeToggle">
+          <i class="fa-solid fa-circle-half-stroke"></i>
+        </button>
+      </div>
+    </div>
+        <div class="search-bar" id="searchBar">
+    <input type="text" placeholder="Search here...">
+    <button id="closeSearchBtn">✖</button>
+  </div>
+<div class="cart-panel" id="cartPanel">
+  <span class="close-cart" id="closeCartBtn">&times;</span>
+  <h2>Your Cart 🛒</h2>
+
+  <!-- ✅ DYNAMIC CART ITEMS WILL BE INJECTED HERE -->
+  <div id="cartItemsContainer">
+    <!-- JS will load cart items here -->
+  </div>
+
+  <div class="cart-total" id="cartTotal">
+    <strong>Total:</strong> Rs. 0
+  </div>
+
+  <button class="checkout-btn">Proceed to Checkout</button>
+</div>
+
+        <!-- <div class="cart-panel" id="cartPanel">
+          <span class="close-cart" id="closeCartBtn">&times;</span>
+          <h2>Your Cart 🛒</h2>
+
+          <div class="cart-item">
+            <img src="trouser2.jpeg" alt="Item">
+            <div class="item-details">
+              <h4>Product Name</h4>
+              <p>Quantity: 1</p>
+              <p>Price: Rs. 1,200</p>
+            </div>
+          </div>
+
+          <div class="cart-total">
+            <strong>Total:</strong> Rs. 1,200
+          </div>
+
+          <button class="checkout-btn">Proceed to Checkout</button>
+        </div> -->
+      </div>
+
+      <input type="text" class="search-box" placeholder="Search..." style="display: none;">
+    </div>
+
+    <header class="hero-carousel">
+
+      <!-- WhatsApp Icon -->
+      <!-- <a href="https://wa.me/923001234567" class="whatsapp-icon" target="_blank">
+        <img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" alt="WhatsApp">
+      </a> -->
+
+      <div class="hero-slide active">
+        <img src="md-salman-tWOz2_EK5EQ-unsplash.jpg" alt="Slide 1">
+        <div class="hero-text">
+          <h1>New Summer Collection</h1>
+          <p>Stay ahead with the latest fashion trends</p>
+          <a href="#" class="btn">Shop Now</a>
+        </div>
+      </div>
+
+      <div class="hero-slide">
+        <img src="parker-burchfield-tvG4WvjgsEY-unsplash.jpg" alt="Slide 2">
+        <div class="hero-text">
+          <h1>Mid-Year Sale</h1>
+          <p>Up to 50% OFF – Limited Time Only</p>
+          <a href="#" class="btn">Grab Deal</a>
+        </div>
+      </div>
+
+      <div class="hero-slide">
+        <img src="keagan-henman-xPJYL0l5Ii8-unsplash.jpg" alt="Slide 3">
+        <div class="hero-text">
+          <h1>Streetwear Collection</h1>
+          <p>Bold. Modern. Unique.</p>
+          <a href="#" class="btn">Explore</a>
+        </div>
+      </div>
+    </header>
+
+    <button class="nav prev">&#10094;</button>
+    <button class="nav next">&#10095;</button>
+    </header>
+    <div class="top-sell">
+      <h1>TOP SELLING</h1>
+
+    </div>
+    <div class="main" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">
+      <div class="sub-main">
+        <div class="img1"></div>
+        <div class="text">Wide Leg Cargo Trouser Green</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn" data-name="Wide Leg Cargo Trouser  Green" data-price="1999">Add To Cart</button>
+        </div>
+      </div>
+      <div class="sub-main">
+        <div class="img4"></div>
+        <div class="text">Wide Leg Cargo Trouser Dark Blue</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn" data-name="Wide Leg Cargo Trouser Dark Blue" data-price="1999" >Add To Cart</button>
+        </div>
+      </div>
+      <div class="sub-main">
+        <div class="img3"></div>
+        <div class="text">Wide Leg Cargo Trouser Off White</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn" data-name="Wide Leg Cargo Trouser  Off White" data-price="1999">Add To Cart</button>
+        </div>
+      </div>
+      <div class="sub-main">
+        <div class="img2"></div>
+        <div class="text">Wide Leg Cargo Trouser Dark Beige</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn" data-name="Wide Leg Cargo Trouser Dark Beige " data-price="1999">Add To Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="view" data-aos="fade-up" data-aos-duration="800">
+      <!-- <button class="vw"   >View Allers </button> -->
+    </div>
+    <!-- <h1>NEW ARRIVALS</h1> -->
+    <div class="view">
+      <button class="Viewhi"> View All </button>
+    </div>
+    <h1 style="text-align: center; margin-top: 1.5%;"> NEW ARRIVALS </h1>
+    <div class="main" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">
+      <div class="sub-main">
+        <div class="img5"></div>
+        <div class="text">Wide Leg Cargo Trouser Black</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn">Add To Cart</button>
+        </div>
+      </div>
+      <div class="sub-main">
+        <div class="img6"></div>
+        <div class="text">Wide Leg Cargo Trouser Black</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn">Add To Cart</button>
+        </div>
+      </div>
+      <div class="sub-main">
+        <div class="img7"></div>
+        <div class="text">Wide Leg Cargo Trouser Black</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn">Add To Cart</button>
+        </div>
+      </div>
+      <div class="sub-main">
+        <div class="img8"></div>
+        <div class="text">Wide Leg Cargo Trouser Black</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn">Add To Cart</button>
+        </div>
+
+      </div>
+
+    </div>
+    <h1 style="text-align: center; margin-top: 1.5%;">T-SHIRTS </h1>
+    <div class="main" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000" ;>
+      <div class="sub-main">
+        <div class="img5"></div>
+        <div class="text">orange drop tee</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn" data-name="orange drop tee" data-price="1999">Add To Cart</button>
+        </div>
+      </div>
+      <div class="sub-main">
+        <div class="img6"></div>
+        <div class="text">Olive Full Sleeves Hoodie</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn" data-name="Olive Full Sleeves Hoodie" data-price="1999">Add To Cart</button>
+        </div>
+      </div>
+      <div class="sub-main">
+        <div class="img7"></div>
+        <div class="text"> White Over-Sized Tee</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn" data-name="White Over-Sized Tee" data-price="1999">Add To Cart</button>
+        </div>
+      </div>
+      <div class="sub-main">
+        <div class="img8"></div>
+        <div class="text">Black Over Sized Tee</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn" data-name="Black Over Sized Tee" data-price="1999">Add To Cart</button>
+        </div>
+
+      </div>
+
+    </div>
+    <div class="view" data-aos="fade-up" data-aos-duration="800">
+      <!-- <button class="vw"   >View Allers </button> -->
+    </div>
+    <!-- <h1>NEW ARRIVALS</h1> -->
+    <div class="kholi">
+      <button class="kholo"> View All </button>
+    </div>
+    </div>
+    <h1 style="text-align: center; padding-top: 60px;">TROUSERS</h1>
+    <div class="main" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">
+      <div class="sub-main">
+        <div class="img1"></div>
+        <div class="text">Wide Leg Cargo Trouser Black</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn" data-name="Wide Leg Cargo Trouser Black" data-price="1999">Add To Cart</button>
+        </div>
+      </div>
+      <div class="sub-main">
+        <div class="img4"></div>
+        <div class="text">Wide Leg Cargo Trouser Beige</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn" data-name="Wide Leg Cargo Trouser Beige" data-price="1999">Add To Cart</button>
+        </div>
+      </div>
+      <div class="sub-main">
+        <div class="img3"></div>
+        <div class="text">Wide Leg Cargo Trouser Camel</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn" data-name="Wide Leg Cargo Trouser Camel" data-price="1999">Add To Cart</button>
+        </div>
+      </div>
+      <div class="sub-main">
+        <div class="img2"></div>
+        <div class="text">Wide Leg Cargo Trouser Navy Blue</div>
+        <div class="rat"><i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <i class="fa-solid fa-star sitara"></i>
+          <span style="padding-left: 25px;"> (30)</span>
+        </div>
+        <div class="price">Was<span
+            style="text-decoration: line-through; padding-right:15px ;font-size: small;font-weight: 400;"> Rs
+            2,999.00</span>Now RS 1,999.00</div>
+        <div class="bun">
+          <button class="btn" data-name="Wide Leg Cargo Trouser Navy Blue " data-price="1999">Add To Cart</button>
+        </div>
+      </div>
+
+    </div>
+    <div class="trou">
+      <button class="tr-open"> View All </button>
+    </div>
+    <div class="rew-head">
+      <h3>Let Our customer Speaks for Us <br>
+      </h3>
+      <i class="fa-solid fa-star sit"></i>
+      <i class="fa-solid fa-star sit"></i>
+      <i class="fa-solid fa-star sit"></i>
+      <i class="fa-solid fa-star sit"></i>
+      <i class="fa-solid fa-star sit"></i>
+      <p>from 178 Reviews ✅</p>
+    </div>
+    <div class="review-carousel">
+      <div class="review-track">
+        <div class="review-card">
+          <h3>Excellent Trouser</h3>
+          <p> "Great fit and finish! - Ahmed" Lorem ipsum dolor <br></p>
+          <p>sit amet consectetur adipisicing elit. Sequi. </p>
+          <div class="ratingss">
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+          </div>
+          <!-- <img src="keagan-henman-xPJYL0l5Ii8-unsplash.jpg" alt="Product Image" class="product-image"> -->
+        </div>
+        <div class="review-card">
+          <h3>High Quality</h3>
+          <p> "Great fit and finish! - sara" Lorem ipsum dolor <br></p>
+          <p>sit amet consectetur adipisicing elit. Sequi. </p>
+          <div class="ratingss">
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <h3>Affordable prices </h3>
+          <p>"Very affordable - Bilal" Lorem ipsum dolor <br></p>
+          <p>sit amet consectetur adipisicing elit. Sequi. </p>
+          <div class="ratingss">
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+          </div>
+        </div>
+        <div class="review-card">
+          <h3>Fast Delivery</h3>
+          <p>"Quick delivery! - Ayesha" Lorem ipsum dolor <br></p>
+          <p>sit amet consectetur adipisicing elit. Sequi. </p>
+          <div class="ratingss">
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+          </div>
+        </div>
+        <div class="review-card">
+          <h3>Highly Recommended</h3>
+          <p>"Highly recommended! - Umar" Lorem ipsum dolor <br></p>
+          <p>sit amet consectetur adipisicing elit. Sequi. </p>
+          <div class="ratingss">
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+          </div>
+        </div>
+        <div class="review-card">
+          <h3>Perfect Match</h3>
+          <p>"Color is same as shown! - Zoya"Lorem ipsum dolor </p>
+          <p>sit amet consectetur adipisicing elit. Sequi. </p>
+          <div class="ratingss">
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+            <i class="fa-solid fa-star sit"></i>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+    <div class="new-sec">
+      <div class="sec-one">
+
+        <div class="ratingss">
+          <i class="fa-solid fa-star site"></i>
+          <i class="fa-solid fa-star site"></i>
+          <i class="fa-solid fa-star site"></i>
+          <i class="fa-solid fa-star site"></i>
+          <i class="fa-solid fa-star site"></i>
+          <span style="padding-top: 10px;">6 5 Reviews</span>
+        </div>
+        <div class="sec-judge">
+          verified by ✅ clear.com
+        </div>
+
+      </div>
+      <div class="opposite">
+        <i class="fa-solid fa-certificate var"></i>
+        <i class="fa-solid fa-certificate var "></i>
+        <i class="fa-solid fa-certificate var "></i>
+      </div>
+    </div>
+    </div>
+    <div class="payment-methods">
+      <div class="del"><i class="fa-solid fa-truck-fast test"></i>
+        <i class="fa-solid fa-headset test"></i>
+        <i class="fa-solid fa-credit-card test"></i>
+        <i class="fa-solid fa-envelope test"></i>
+
+      </div>
+      <div class="shipping">
+        <div class="truck">
+          <i class="fa-solid fa-truck-fast tru"></i>
+          <h4>Fast Shipping</h4>
+          <div class="tx">
+            <p>We offer fast and reliable shipping</p>
+            <p>to ensure your order reaches you as </p>
+            <p style="padding-left: 30px;">quickly as possible.
+
+          </div>
+        </div>
+        <div class="truck">
+          <i class="fa-solid fa-rotate-left tru "></i>
+          <h4>EASY RETURN</h4>
+          <div class="tx">
+            <p>Return Or Exchange With In 15 Days</p>
+          </div>
+
+        </div>
+        <div class="truck">
+          <i class="fa-solid fa-headphones tru"></i>
+          <h4>24/7 Support</h4>
+          <div class="tx">
+            <p>Email Us at:<span style="font-weight: bold; text-decoration: underline;">XYZ@gmail.com</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="about">
+        <div class="about-foot">
+          <div class="texts">
+            <h1>About Us</h1>
+            <div class="ekor">
+              <p>At [Your Brand Name], we bring you stylish and affordable clothing designed Lorem ipsum dolor sit amet
+                consectetur adipisicing elit. Dolore?,</p>
+              <p> for everyday comfort.
+                Our goal is to offer quality fashion with fast delivery and Lorem ipsum dolor sit amet consectetur
+                adipisicing elit. Corporis?</p>
+              <p>and top-notch customer service.
+                Dress with confidence — your style, your way. Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Ex and?</p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque!</p>
+
+            </div>
+            <div class="con">
+              <button class="uss">Contact Us</button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+    </div>
+    <div class="info" data-aos="fade-up" data-aos-delay="600" data-aos-duration="800">
+      <div class="informa">
+        <ul>
+          <h1>THREAD</h1>
+          <li>
+            <p>Crafted with care. Worn with pride. <br>
+
+              Follow the thread — Stay connected. <br>
+
+              Your journey, your thread. <br>
+
+              Minimal by design. Bold by choice.</p> <br>
+          </li>
+        </ul>
+        <ul class="how">
+          <h1>OUR SHOP</h1>
+
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="newarri.html">New Arrivals</a></li>
+          <li><a href="trouser.html">Trousers</a></li>
+          <li><a href="Home.html">Over sized t-shirts</a></li>
+          <li><a href="Home.html">Hoodies</a></li>
+          <li><a href="contact us zaz.html">Contact us </a></li>
+          <li><a href="Home.html">Trac Your Order</a></li>
+
+        </ul>
+        <ul class="how">
+          <h1>COMPANY INFORMATION</h1>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="privacy.html">Refund Policy</a></li>
+          <li><a href="privacy.html">Term Of Services</a></li>
+          <li><a href="privacy.html">Shipping Policy</a></li>
+          <li><a href="privacy.html">Contact Information</a></li>
+        </ul>
+        <ul>
+          <h1>For More Information</h1>
+          <li><span style="font-weight: bold; color: rgb(122, 114, 114); font-size: large;">Email:</span>
+            Threadofficial@gmail.com</li>
+          <li><span style="font-weight: bold; color: rgb(122, 114, 114); font-size: large;">Whatsapp : </span>
+            021256358987 </li>
+        </ul>
+
+      </div>
+      <div class="news">
+        <h2 style="margin-left: 23%;">Sign up to to our Newsletter</h2>
+        <div class="linking">
+          <div class="lett">
+            <input type="text" class="inps" name="email" placeholder="Email"
+            class="inps" 
+      placeholder="Enter your email"
+      autocomplete="email"
+      required>
+            <button type="submit" class="subbsi">→</button>
+
+          </div>
+          <div class="ins">
+            <li><a href="https://www.instagram.com/"><i class="fa-brands fa-instagram social"></i></li></a>
+            <li><a href="https://www.facebook.com/"><i class="fa-brands fa-facebook social"></i></li></a>
+            <li><a href="https://www.instagram.com/"><i class="fa-brands fa-tiktok social"></i></li></a>
+
+
+          </div>
+          
+        </div>
+        
+        
+      </div>
+      <div class="refund">
+        <li>© 2025,</li>
+        <li><a href="thread.html">Thread </a></li>
+        <li><a href="Refund.hrml">Refund policiy</a></li>
+        <li><a href="Refund.hrml">Privacy policiy</a></li>
+        <li><a href="Refund.hrml">Term Of Services</a></li>
+        <li><a href="Refund.hrml">Shipping Policy </a></li>
+        <li><a href="Refund.hrml">Contact Information </a></li>
+        
+        
+
+      </div>
+    </div>
+    </div>
+    <a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank">
+      <img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" alt="WhatsApp">
+    </a>
+
+
+    
+    <!-- <div class="input-box">
+  <input type="email" placeholder="Enter your email" required>
+  <span class="arrow">→</span>
+</div> -->
+
+
+<!-- Cart Notification Alert -->
+<div id="cartNotification">
+  ✔️ Added to Cart
+</div>
+
+    <div class="custom-popup" id="popup">
+  <p id="popup-message">Thank you for subscribing!</p>
+  <button onclick="closePopup()">OK</button>
+</div>
+    
+<div id="cartNotification">
+  ✔️ Added to Cart
+</div>
+<script>
+      AOS.init();
+    </script>
+<script src="zaz.js"></script>
+  </body>
+
+  </html> 

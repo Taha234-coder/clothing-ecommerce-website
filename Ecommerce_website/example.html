@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+
+  <!-- AOS JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <link rel="stylesheet" href="zaz.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <meta charset="UTF-8">
+  <title>Thread Verse</title>
+
+  <!-- ✅ CSS in <style> tag -->
+  <style>
+    .search-bar {
+      display: none;
+      justify-content: center;
+      align-items: center;
+      padding: 15px 20px;
+      background-color: #f0f0f0;
+      gap: 10px;
+      transition: all 0.3s ease;
+    }
+
+    .search-bar input {
+      width: 60%;
+      max-width: 500px;
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      outline: none;
+    }
+
+    .search-bar button {
+      padding: 10px 15px;
+      font-size: 16px;
+      cursor: pointer;
+      background-color: #333;
+      color: white;
+      border: none;
+      border-radius: 6px;
+    }
+
+    .icoo {
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ✅ Navbar -->
+  <div class="opt">
+    <div class="logo">
+      <span style="font-weight: bold; font-size: larger;">THREAD VERSE</span>
+    </div>
+
+    <div class="vari">
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="newarri.html">New Arrivals</a></li>
+      <li><a href="trouser.html">Trousers</a></li>
+      <li><a href="Home.html">Over sized t-shirts</a></li>
+      <li><a href="Home.html">Hoodies</a></li>
+      <li><a href="contact-us.html">Contact us </a></li>
+      <li><a href="Home.html">Trac Your Order</a></li>
+    </div>
+
+    <div class="icons">
+      <li>
+        <!-- ✅ search icon with onclick -->
+        <i class="fa-solid fa-magnifying-glass icoo" onclick="toggleSearch()"></i>
+      </li>
+
+      <li><i class="fa-solid fa-user chico"></i>
+        <ul class="profile-dropdown" id="profileDropdown">
+          <li><a href="#">My Profile</a></li>
+          <li><a href="#">My Orders</a></li>
+          <li><a href="#">Logout</a></li>
+        </ul>
+      </li>
+
+      <li><i class="fa-solid fa-bag-shopping icoos"></i></li>
+
+      <button id="darkModeToggle">
+        <i class="fa-solid fa-circle-half-stroke"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- ✅ Hidden Search Bar -->
+  <div class="search-bar" id="searchBar">
+    <input type="text" placeholder="Search here...">
+    <button onclick="toggleSearch()">✖</button>
+  </div>
+
+  <!-- ✅ JS in <script> tag -->
+  <script>
+    function toggleSearch() {
+      const bar = document.getElementById("searchBar");
+      if (bar.style.display === "flex") {
+        bar.style.display = "none";
+      } else {
+        bar.style.display = "flex";
+        bar.querySelector("input").focus();
+      }
+    }
+  </script>
+
+  <!-- ✅ Font Awesome for icons (optional) -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</body>
+</html>
